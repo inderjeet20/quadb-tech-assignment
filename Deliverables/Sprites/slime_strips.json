@@ -1,0 +1,80 @@
+{
+  "cellWidth": 256,
+  "cellHeight": 256,
+  "pixelsPerUnit": 128,
+  "pivotX": 0.5,
+  "pivotY": 0.078125,
+  "facing": "right",
+  "animations": [
+    {
+      "name": "idle",
+      "file": "slime_idle_12f.png",
+      "frames": 12,
+      "fps": 10,
+      "loop": true
+    },
+    {
+      "name": "move",
+      "file": "slime_move_8f.png",
+      "frames": 8,
+      "fps": 14,
+      "loop": true
+    },
+    {
+      "name": "jump_start",
+      "file": "slime_jump_start_3f.png",
+      "frames": 3,
+      "fps": 24,
+      "loop": false
+    },
+    {
+      "name": "jump_rise",
+      "file": "slime_jump_rise_3f.png",
+      "frames": 3,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "name": "jump_apex",
+      "file": "slime_jump_apex_3f.png",
+      "frames": 3,
+      "fps": 14,
+      "loop": false
+    },
+    {
+      "name": "jump_fall",
+      "file": "slime_jump_fall_3f.png",
+      "frames": 3,
+      "fps": 12,
+      "loop": true
+    },
+    {
+      "name": "land",
+      "file": "slime_land_6f.png",
+      "frames": 6,
+      "fps": 18,
+      "loop": false
+    },
+    {
+      "name": "dash",
+      "file": "slime_dash_6f.png",
+      "frames": 6,
+      "fps": 20,
+      "loop": false
+    },
+    {
+      "name": "hurt",
+      "file": "slime_hurt_5f.png",
+      "frames": 5,
+      "fps": 14,
+      "loop": false
+    },
+    {
+      "name": "death",
+      "file": "slime_death_10f.png",
+      "frames": 10,
+      "fps": 12,
+      "loop": false
+    }
+  ]
+}
